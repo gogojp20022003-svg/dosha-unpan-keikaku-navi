@@ -109,6 +109,10 @@ select:focus,input:focus{border-color:var(--pri);outline:none;box-shadow:0 0 0 3
 .btn-ok:hover{background:#1b5e20}
 .btn-out{border:2px solid var(--pri);color:var(--pri);background:transparent}
 .btn-out:hover{background:var(--pri-lt)}
+.public-download{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn-download{background:var(--acc);color:#fff;text-decoration:none;justify-content:center}
+.btn-download:hover{background:#bf360c;color:#fff;transform:translateY(-1px);box-shadow:var(--shadow)}
+.public-download-note{font-size:.76em;line-height:1.5;color:rgba(255,255,255,.92)}
 .daily-flow{display:flex;flex-wrap:wrap;gap:0;align-items:stretch;margin:16px 0;border:2px solid var(--pri);border-radius:12px;overflow:hidden}
 .daily-flow .fl-item{flex:1;min-width:80px;text-align:center;padding:12px 6px;font-size:.78em;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
 .daily-flow .fl-item .fl-icon{font-size:1.4em}
@@ -278,6 +282,9 @@ table.data-tbl td.num{font-variant-numeric:tabular-nums;text-align:right}
   .ts-axis-label{width:55px;min-width:55px}
   .ts-axis-hour{font-size:.58em}
   .ts-bar{min-width:0}
+  .public-download{align-items:stretch}
+  .public-download .btn-download{width:100%;max-width:100%;white-space:normal;text-align:center;line-height:1.4;padding:10px 14px}
+  .public-download-note{width:100%}
 }
 
 /* === PRINT === */
@@ -338,6 +345,10 @@ table.data-tbl td.num{font-variant-numeric:tabular-nums;text-align:right}
 <div class="app-header">
   <h1><i class="fas fa-truck-moving"></i> 土砂運搬計画ナビ Ver.1.0 <span class="status-badge">令和8年度版・暫定</span></h1>
   <div class="sub">ダンプ1往復の時間から、1日当り運搬量と必要日数を概算比較する検討支援ツール</div>
+  <div class="public-download no-print" aria-label="無料公開版のダウンロード案内">
+    <a class="btn btn-download" href="https://github.com/gogojp20022003-svg/dosha-unpan-keikaku-navi/releases/download/v1.0.0/_Ver1.0_.zip" target="_blank" rel="noopener noreferrer"><i class="fas fa-download" aria-hidden="true"></i><span>無料公開版ZIPをダウンロード</span></a>
+    <div class="public-download-note"><strong>PCに保存して使う場合はこちら</strong><br>ZIP版の利用・Excel出力・印刷はPCを推奨します。</div>
+  </div>
 </div>
 
 <section class="overview-card" aria-labelledby="overviewTitle">
